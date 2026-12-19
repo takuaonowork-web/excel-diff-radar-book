@@ -20,7 +20,7 @@ Pythonを使用したExcel差分比較アプリ「差分レーダー」の設計
 
 ## ダウンロード方法
 
-Releasesページから AonoDiffRadar_Book01.zip をダウンロードし、任意のフォルダに展開してください。
+[Releasesページ](https://github.com/takuaonowork-web/excel-diff-radar-book/releases/tag/first-edition)から `AonoDiffRadar_Book01.zip` をダウンロードし、任意のフォルダに展開してください。
 
 ## 動作確認環境
 
@@ -31,4 +31,26 @@ Releasesページから AonoDiffRadar_Book01.zip をダウンロードし、任�
 
 ## 利用条件
 
-教材の利用条件は、別途掲載する利用条件をご確認ください。
+教材の利用条件については、本リポジトリの [LICENSE.txt](LICENSE.txt) をご確認ください。
+
+外部ライブラリのライセンスについては、教材ZIP内の `THIRD_PARTY_NOTICES.txt` をご参照ください。
+
+## 免責事項
+
+本教材は、学習および技術検証を目的として提供しています。
+
+内容の正確性、安全性および特定の目的への適合性を保証するものではありません。
+
+実際の業務データに使用する場合は、必ず原本をバックアップし、コピーしたファイルで十分な検証を行ってください。
+
+著者の責任は法令に従うものとし、法令により免除または制限できない責任を免除・制限するものではありません。
+
+## 商標について
+
+Microsoft、WindowsおよびExcelは、Microsoftグループの商標または登録商標です。
+
+Python®はPython Software Foundationの登録商標です。
+
+その他の商標は、それぞれの権利者に帰属します。
+
+本書および付属教材は独立した技術学習用コンテンツであり、Microsoft CorporationおよびPython Software Foundationとの提携関係はなく、両団体による認定、承認、後援または推奨を受けたものではありません。
