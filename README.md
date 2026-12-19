@@ -8,7 +8,7 @@
 
 本リポジトリは、書籍「Pythonで作るExcel差分比較アプリ開発」の学習用教材を配布するためのものです。
 
-Pythonを使用したExcel差分比較アプリ「Excel差分レーダー」の設計・実装・GUI開発・テスト・EXE化を学習できます。
+Pythonを使用したExcel差分比較アプリ「差分レーダー」の設計・実装・GUI開発・テスト・EXE化を学習できます。
 
 ## 教材の内容
 
@@ -20,7 +20,7 @@ Pythonを使用したExcel差分比較アプリ「Excel差分レーダー」の�
 
 ## ダウンロード方法
 
-Releasesページから ExcelDiffRadar_Book01.zip をダウンロードし、任意のフォルダに展開してください。
+Releasesページから AonoDiffRadar_Book01.zip をダウンロードし、任意のフォルダに展開してください。
 
 ## 動作確認環境
 
